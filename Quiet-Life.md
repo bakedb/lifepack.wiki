@@ -1,5 +1,5 @@
 # Quiet Life
-In Quiet Life, each player is given four lives. If you loose all four of your lives, you are out of the series.The gimmick is that there are no death messages, so you never know if someone has died until you can communicate through proxy chat. Once someone has lost their last life, [a sound will play](https://minecraft.wiki/w/File:Allay_death1.ogg) and lightning will strike.
+In Quiet Life, each player is given four lives. If you loose all four of your lives, you are out of the series. The gimmick is that there are no death messages, so you never know if someone has died until you can communicate through proxy chat. Once someone has lost their last life, [a sound will play](https://minecraft.wiki/w/File:Allay_death1.ogg) and lightning will strike.
 
 # Rules
 >Note that these rules are not enforced by the data pack and should be enforced by the moderators.
